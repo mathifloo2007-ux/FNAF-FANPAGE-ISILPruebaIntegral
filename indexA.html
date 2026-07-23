@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Five Nights at Freddy's 4</title>
+  <link rel="shortcut icon" href="IMG/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    body {
+      background: #000;
+      color: #fff;
+    }
+    .hero-header {
+      min-height: 60vh;
+      position: relative;
+      overflow: hidden;
+      width: 100vw;
+      margin-left: calc(-50vw + 50%);
+    }
+    .hero-header .carousel-item {
+      height: 60vh;
+    }
+    .hero-header .carousel-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .navbar-brand img.navbar-logo {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body class="bg-black text-white">
+  <audio src="musica/Five Nights at Freddy's 2 Song - The Living Tombstone (FNAF2) [gk-aCL6eyGc].mp3" autoplay loop preload="auto"></audio>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="indexA.html"><img src="IMG/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6ed2b407525721569f32872bd44115bace4a4b441a900013d695b9cf9a8bc1d2b5280db11c91f9217baf4560fb79532862.jfif" alt="FNAF logo" class="navbar-logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="indexA.html"><i class="bi bi-house-fill me-1"></i>Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="Nosotros.html"><i class="bi bi-people-fill me-1"></i>Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html"><i class="bi bi-journal-text me-1"></i>Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="Noticia.html"><i class="bi bi-newspaper me-1"></i>Noticias</a></li>
+            <li class="nav-item"><a class="nav-link" href="indexVideos.html"><i class="bi bi-play-btn-fill me-1"></i>Videos</a></li>
+            <li class="nav-item"><a class="nav-link" href="tienda.html"><i class="bi bi-cart-fill me-1"></i>Tienda</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="Contactos.html"><i class="bi bi-envelope-fill me-1"></i>Contactos</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  <main>
+    <section class="hero-header">
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="IMG/FNAF.jfif" class="d-block w-100" alt="Nightmare animatrónicos">
+          </div>
+          <div class="carousel-item">
+            <img src="IMG/descarga.jfif" class="d-block w-100" alt="Nightmare Freddy">
+          </div>
+          <div class="carousel-item">
+            <img src="IMG/Zazu in fnaf 4.jfif" class="d-block w-100" alt="Nightmare Bonnie">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+      <div class="hero-overlay">
+        <div class="text-center px-4">
+          <h1 class="display-5 fw-bold">Bienvenido a FNAF 4</h1>
+          <p class="lead mb-0">Revive el terror nocturno con los Nightmare animatrónicos y la atmósfera más inquietante de la saga.</p>
+        </div>
+      </div>
+    </section>
+    <div class="container py-5">
+      <div class="row row-cols-1 row-cols-md-3 g-4 mt-4">
+      <div class="col">
+        <div class="card bg-secondary bg-opacity-10 border border-warning text-white h-100">
+          <div class="card-body">
+            <h2 class="card-title text-warning">Bienvenido</h2>
+            <p class="card-text">En esta página encontrarás toda la información sobre FNAF 4: personajes, jugabilidad, historia, curiosidades y más.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card bg-secondary bg-opacity-10 border border-warning text-white h-100">
+          <div class="card-body">
+            <h3 class="card-title">Qué lo hace distinto?</h3>
+            <p class="card-text">En este juego ya no vigilas una pizzería con cámaras; aquí dependes de escuchar sonidos, mirar rápido a las puertas, usar una linterna y revisar el armario y la cama detrás de ti.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card bg-secondary bg-opacity-10 border border-warning text-white h-100">
+          <div class="card-body">
+            <h3 class="card-title">Jugabilidad</h3>
+            <p class="card-text">La estructura básica consiste en aguantar cinco noches principales, con una lógica más centrada en reacción y audio que en vigilancia visual.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card bg-secondary bg-opacity-10 border border-warning text-white h-100">
+          <div class="card-body">
+            <h3 class="card-title">Historia y ambientación</h3>
+            <p class="card-text">La historia se sitúa en el universo original de FNaF y suele ubicarse en torno a 1983. El protagonista es un niño pequeño que vive experiencias traumáticas vinculadas a los animatrónicos.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card bg-secondary bg-opacity-10 border border-warning text-white h-100">
+          <div class="card-body">
+            <h3 class="card-title">Personajes y enemigos</h3>
+            <p class="card-text">Los animatrónicos más importantes son Nightmare Freddy, Nightmare Bonnie, Nightmare Chica, Nightmare Foxy y Nightmare Fredbear.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card bg-secondary bg-opacity-10 border border-warning text-white h-100">
+          <div class="card-body">
+            <h3 class="card-title">Por qué es famoso?</h3>
+            <p class="card-text">FNaF 4 es recordado por dar un giro fuerte a la jugabilidad y por su historia ambigua, que generó muchas teorías sobre la cronología de la saga.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card bg-secondary bg-opacity-10 border border-warning text-white h-100">
+          <div class="card-body">
+            <h3 class="card-title">Datos prácticos</h3>
+            <ul class="mb-0">
+              <li>Salió originalmente en 2015 para PC.</li>
+              <li>En Android aparece como una versión remasterizada.</li>
+              <li>La versión móvil mantiene la idea central: sobrevivir hasta las 6 a. m.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card bg-secondary bg-opacity-10 border border-warning text-white h-100">
+          <div class="card-body">
+            <h3 class="card-title">Curiosidades</h3>
+            <p class="card-text">FNaF 4 se siente menos estratégico y más sensorial: escuchar bien puede ser tan importante como mirar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-center text-white py-4">
+    <div class="container">
+      <div class="mb-3">
+        <a href="https://www.instagram.com/fnafnews1/" target="_blank" class="text-white mx-2"><i class="bi bi-instagram fs-4"></i></a>
+        <a href="https://www.youtube.com/@animdude" target="_blank" class="text-white mx-2"><i class="bi bi-youtube fs-4"></i></a>
+      </div>
+      <p class="mb-0">&copy; 2026 Five Nights at Freddy's</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

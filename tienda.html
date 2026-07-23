@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Five Nights at Freddy's</title>
+    <link rel="icon" href="IMG/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-A3XH5/TCm8Q/G...tu-integrity..." crossorigin="anonymous"></script>
+    <style>
+    *{
+    margin: 0;
+    padding: 0;
+    --color1: white;
+    --color2: #f5a306;
+    --color3: black;
+    }
+    html, body {
+    background: linear-gradient(180deg, #000000 30%, #3b0000 50%, #8a0000 100%);
+    background-attachment: fixed;
+    min-height: 100%;
+    }
+    #logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--color1);
+    }
+    #menu{
+    position: sticky;
+    top: 0px;
+    z-index: 1000;
+    margin-top: -20px;
+    }
+    #menu nav ul{
+    background-color: var(--color3);
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 10px;
+    flex-direction: row;
+    }
+    #menu nav ul li{
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    transform-origin: center;
+    cursor: pointer;    
+    background-image: url('IMG/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg');
+    }
+    #menu nav ul li a{
+    background-image: url('IMG/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+    cursor: pointer;
+    color: var(--color2);
+    }
+    #menu nav ul li:hover{
+    transform: scale(1.2);
+    text-decoration: none;
+    }   
+    #menu nav ul li:hover a{
+    color: var(--color2);
+    }
+    #redes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    }
+    #inicio-portada{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    }
+    #inicio-portada img{
+    width: 100%;
+    height: auto;
+    }
+    .subtitle {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 30px 20px 10px;
+      color: var(--color1);
+    }
+    .subtitle h1,
+    .subtitle p {
+      margin: 0;
+    }
+    .subtitle h1 {
+      margin-bottom: 0.6rem;
+    }
+    .product-tabs {
+      padding: 40px 0;
+      color: var(--color1);
+    }
+    .product-tabs .nav-tabs {
+      justify-content: flex-start;
+      gap: 0.25rem;
+    }
+    .product-tabs .nav-tabs .nav-link {
+      color: var(--color1);
+      border: 1px solid rgba(255,255,255,.15);
+      border-bottom: none;
+      background: rgba(255,255,255,.05);
+      padding: 0.35rem 0.65rem;
+      font-size: 0.9rem;
+      min-height: 2.2rem;
+      flex: 0 0 auto !important;
+      max-width: 180px;
+      text-align: center;
+    }
+    .product-tabs .nav-tabs .nav-link.active {
+      background: rgba(245,163,6,.15);
+      color: var(--color2);
+      border-color: rgba(245,163,6,.35);
+    }
+    .product-tabs .nav-tabs .nav-item {
+      margin-bottom: -1px;
+    }
+    .product-tabs .card {
+      background: rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(255,255,255,.12);
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-tabs .card-img-top {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 320px;
+      object-fit: cover;
+    }
+    .product-tabs .card-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.25rem;
+    }
+    .product-tabs .card-title {
+      font-size: 1.2rem;
+    }
+    .product-tabs .card-text {
+      color: rgba(255,255,255,.85);
+      flex-grow: 1;
+    }
+    .product-tabs button.btn-success {
+      background: #0f8b28;
+      border-color: #0f8b28;
+      width: 100%;
+    }
+    .product-tabs .special-card {
+      background: rgba(0, 0, 0, 0.4);
+      border: 1px solid rgba(255,255,255,.12);
+    }
+    .product-tabs .special-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 420px;
+      object-fit: cover;
+    }
+    .product-tabs .subtitle {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto 30px;
+      padding: 0 15px;
+    }
+    @media (max-width: 768px) {
+    #logo {
+        padding: 15px;
+    }
+    
+    #logo img {
+        max-width: 120px;
+    }
+    
+    #menu nav ul {
+        padding: 8px 15px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+    
+    #menu nav ul li {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+    
+    #menu nav ul li a {
+        font-size: 13px;
+    }
+    
+    main section {
+        width: 90%;
+        padding: 20px;
+        margin: 10px auto;
+    }
+    
+    main section h3 {
+        font-size: 1.1rem;
+    }
+    
+    .galeria1 div, .galeria2 div {
+        width: 48%;
+    }
+    
+    #videos h3 {
+        margin: 30px 20px;
+        font-size: 16px;
+    }
+}
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .navbar-brand img.navbar-logo {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+        <a class="navbar-brand fw-bold" href="indexA.html"><img src="IMG/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6ed2b407525721569f32872bd44115bace4a4b441a900013d695b9cf9a8bc1d2b5280db11c91f9217baf4560fb79532862.jfif" alt="FNAF logo" class="navbar-logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="indexA.html"><i class="bi bi-house-fill me-1"></i>Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="Nosotros.html"><i class="bi bi-people-fill me-1"></i>Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html"><i class="bi bi-journal-text me-1"></i>Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="Noticia.html"><i class="bi bi-newspaper me-1"></i>Noticias</a></li>
+            <li class="nav-item"><a class="nav-link" href="indexVideos.html"><i class="bi bi-play-btn-fill me-1"></i>Videos</a></li>
+            <li class="nav-item"><a class="nav-link" href="tienda.html"><i class="bi bi-cart-fill me-1"></i>Tienda</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="Contactos.html"><i class="bi bi-envelope-fill me-1"></i>Contactos</a></li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+    <main class="container py-5 product-tabs">
+        <div class="subtitle mb-4">
+            <h1>Peluches especiales de FNAF</h1>
+            <p>Descubre nuestros peluches exclusivos de los personajes más populares de Five Nights at Freddy's.</p>
+        </div>
+        <ul class="nav nav-tabs mb-4" id="productTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="todos-tab" data-bs-toggle="tab" data-bs-target="#todos" type="button" role="tab" aria-controls="todos" aria-selected="true">Todos los peluches</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="especial-tab" data-bs-toggle="tab" data-bs-target="#especial" type="button" role="tab" aria-controls="especial" aria-selected="false">Especial</button>
+            </li>
+        </ul>
+        <div class="tab-content" id="productTabsContent">
+            <div class="tab-pane fade show active" id="todos" role="tabpanel" aria-labelledby="todos-tab">
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 text-center">
+                            <img src="IMG/Plushie Golden Freddy_Fredbear.jfif" class="card-img-top img-fluid rounded-3" alt="Peluche Nightmare">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Peluche Nightmare</h5>
+                                <p class="card-text text-white">Un peluche adorable del personaje más aterrador de FNAF 4.</p>
+                                <button type="button" class="btn btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Haz clic para comprar el peluche Nightmare">Comprar por 69.99$</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 text-center">
+                            <img src="IMG/Funko Plush_ Five nights at Freddy’s - Nightmare  16 Figure Plush.jfif" class="card-img-top img-fluid rounded-3" alt="Peluche Tenebroso">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Peluche Tenebroso</h5>
+                                <p class="card-text text-white">Un peluche con un diseño oscuro y aterrador para los fans de FNAF.</p>
+                                <button type="button" class="btn btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Haz clic para comprar el peluche Tenebroso">Comprar por 59.99$</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100 text-center">
+                            <img src="IMG/Bonnie plushie.jfif" class="card-img-top img-fluid rounded-3" alt="Peluche Bonnie">
+                            <div class="card-body">
+                                <h5 class="card-title text-warning">Peluche Bonnie</h5>
+                                <p class="card-text text-white">Un peluche adorable del personaje más amigable de FNAF.</p>
+                                <button type="button" class="btn btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Haz clic para comprar el peluche Bonnie">Comprar por 49.99$</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="especial" role="tabpanel" aria-labelledby="especial-tab">
+                <div class="row justify-content-center g-4">
+                    <div class="col-12 col-lg-8">
+                        <div class="card h-100 text-center special-card">
+                            <img src="IMG/Five Nights at Freddy's - Peluche Freddy- Funko - Peluches frikis.jfif" class="card-img-top img-fluid rounded-4 shadow-lg" alt="Peluche especial">
+                            <div class="card-body">
+                                <h2 class="text-warning mb-3">Exclusivo Peluche Especial</h2>
+                                <p class="text-white fs-5 mb-3">Un peluche premium con diseño aterrador y detalles exclusivos inspirados en FNAF 4.</p>
+                                <p class="text-white mb-4">Ideal para coleccionistas que buscan una pieza destacada en su repositorio de coleccionables.</p>
+                                <button type="button" class="btn btn-lg btn-success" data-bs-toggle="popover" data-bs-trigger="click" data-bs-title="Stock agotado!" data-bs-content="Este producto se encuentra agotado permanentemente. Mal por ti :)">Comprar por 99.99$</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-dark text-center text-white py-4">
+        <div class="container">
+        <div class="mb-3">
+            <a href="https://www.instagram.com/fnafnews1/" target="_blank" class="text-white mx-2"><i class="bi bi-instagram fs-4"></i></a>
+            <a href="https://www.youtube.com/@animdude" target="_blank" class="text-white mx-2"><i class="bi bi-youtube fs-4"></i></a>
+        </div>
+        <p class="mb-0">&copy; 2026 Five Nights at Freddy's</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('[data-bs-toggle="popover"]').forEach((element) => {
+                new bootstrap.Popover(element);
+            });
+            document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach((element) => {
+                new bootstrap.Tooltip(element);
+            });
+        });
+    </script>
+</body>
+</html>

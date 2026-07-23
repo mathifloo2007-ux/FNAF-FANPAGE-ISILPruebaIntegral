@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Five Nights at Freddy's</title>
+    <link rel="icon" href="IMG/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="estiloGaleria.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <style>
+        .news-tabs {
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        .text-center h1 {
+            color: #f5a306;
+        }
+        .text-center p.lead {
+            color: #ffd96a;
+        }
+        .news-tabs .nav-link {
+            border-radius: 0.75rem;
+            text-align: left;
+            color: #ffd966;
+        }
+        .news-tabs .nav-link:hover {
+            color: #fff;
+        }
+        .news-tabs .nav-link.active {
+            background-color: #f5a306;
+            color: #000;
+            border-color: #f5a306;
+        }
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .navbar-brand img.navbar-logo {
+            height: 36px;
+            width: auto;
+            object-fit: contain;
+        }
+        .news-pane {
+            min-height: 620px;
+        }
+        .news-pane img {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: 400px;
+            object-fit: cover;
+            margin: 0 auto 1.25rem;
+            border-radius: 1rem;
+        }
+        .news-pane img.small-img {
+            width: 90%;
+            max-width: 750px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <audio src="musica/Never Be Alone (FNAF4 Song) - Shadrow [uQpKzPCBqc4].mp3" autoplay loop volume="0.6" preload="auto"></audio>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+        <a class="navbar-brand fw-bold" href="indexA.html"><img src="IMG/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6ed2b407525721569f32872bd44115bace4a4b441a900013d695b9cf9a8bc1d2b5280db11c91f9217baf4560fb79532862.jfif" alt="FNAF4" class="navbar-logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="#navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="indexA.html"><i class="bi bi-house-fill me-1"></i>Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="Nosotros.html"><i class="bi bi-people-fill me-1"></i>Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html"><i class="bi bi-journal-text me-1"></i>Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="Noticia.html"><i class="bi bi-newspaper me-1"></i>Noticias</a></li>
+            <li class="nav-item"><a class="nav-link" href="indexVideos.html"><i class="bi bi-play-btn-fill me-1"></i>Videos</a></li>
+            <li class="nav-item"><a class="nav-link" href="tienda.html"><i class="bi bi-cart-fill me-1"></i>Tienda</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="Contactos.html"><i class="bi bi-envelope-fill me-1"></i>Contactos</a></li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+    <main class="container py-5">
+        <div class="text-center text-white mb-5">
+            <h1 class="display-5 fw-bold">Noticias FNAF</h1>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <div class="row g-4">
+                    <div class="col-12">
+                        <ul class="nav nav-tabs news-tabs mb-4" id="newsTabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="news1-tab" data-bs-toggle="tab" data-bs-target="#news1" type="button" role="tab" aria-controls="news1" aria-selected="true">FNAF 1</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="news2-tab" data-bs-toggle="tab" data-bs-target="#news2" type="button" role="tab" aria-controls="news2" aria-selected="false">FNAF SL</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="news3-tab" data-bs-toggle="tab" data-bs-target="#news3" type="button" role="tab" aria-controls="news3" aria-selected="false">FNAF SB</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="news4-tab" data-bs-toggle="tab" data-bs-target="#news4" type="button" role="tab" aria-controls="news4" aria-selected="false">FNAF HW</button>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-12">
+                        <div class="tab-content text-white border border-warning rounded-4 p-4 bg-dark bg-opacity-10" id="newsTabsContent">
+                    <div class="tab-pane fade show active news-pane" id="news1" role="tabpanel" aria-labelledby="news1-tab">
+                                <h2 class="h3 text-warning">FNAF 1 llega a nuevas plataformas</h2>
+                                <p>La experiencia original se expande con versiones remasterizadas para PC y móviles, conservando el terror clásico de Freddy Fazbear's Pizza.</p>
+                                <p>La edición remasterizada promete sonido mejorado, texturas renovadas y ajustes en la iluminación para hacer que cada salto sea más impactante. Los jugadores veteranos ya reportan que el aura de tensión se siente igual de fuerte, pero con una apariencia más pulida en pantallas modernas.</p>
+                                <p>Además, la versión móvil incluirá controles táctiles optimizados y soporte para gamepads, lo que significa que podrás sentir la misma atmósfera claustrofóbica de la pizzería de Freddy en cualquier lugar. Se añaden mejoras a los efectos de audio para resaltar los pasos, risas y puertas a tu alrededor.</p>
+                                <p>La comunidad ya está compartiendo mods nostálgicos que reimaginan los animatrónicos con skins retro, y los desarrolladores han prometido actualizaciones periódicas si la respuesta es positiva. Habrá eventos especiales dentro del juego para celebrar el regreso del clásico.</p>
+                                <img src="IMG/FNAF1.jpg" class="img-fluid rounded shadow-sm small-img" alt="FNAF 1 noticia">
+                            </div>
+                            <div class="tab-pane fade news-pane" id="news2" role="tabpanel" aria-labelledby="news2-tab">
+                                <h2 class="h3 text-warning">Sister Location celebra su aniversario</h2>
+                                <p>Los fans de Circus Baby reciben contenidos especiales y easter eggs dentro del juego para conmemorar un nuevo año.</p>
+                                <p>El aniversario trae una serie de desafíos limitados con recompensas exclusivas, incluyendo nuevas mecánicas de sigilo y secuencias de escape que no estaban en la versión original. Estos desafíos obedecen a un patrón más ágil y requieren memorizar el comportamiento de animatrónicos como Ballora y Funtime Freddy.</p>
+                                <p>Los jugadores que completen el evento recibirán un diseño exclusivo para Circus Baby y una escena secreta que revela más detalles sobre el paradero de Ennard. Esta historia adicional sugiere un pasado aún más oscuro para Circus Baby y su conexión con el circo abandonado.</p>
+                                <p>También se ha confirmado que habrá mensajes ocultos adicionales en las salas de mantenimiento, perfectos para los fans que disfrutan descifrando la historia oculta en cada rincón de la base. La atmósfera sonora del juego se intensifica con susurros y alarmas de emergencia que elevarán la tensión.</p>
+                                <img src="IMG/FNAF SL.jpg" class="img-fluid rounded shadow-sm" alt="FNAF SL noticia">
+                            </div>
+                            <div class="tab-pane fade news-pane" id="news3" role="tabpanel" aria-labelledby="news3-tab">
+                                <h2 class="h3 text-warning">Se filtra nuevo contenido de Security Breach</h2>
+                                <p>Varios dataminers señalan que un parche llegará con más áreas del Mega Pizzaplex y nuevos animatrónicos.</p>
+                                <p>Las filtraciones mencionan mapas adicionales alrededor de la zona del estacionamiento y nuevas habitaciones secretas que podrían contener pistas sobre la historia de Vanny. Algunos archivos apuntan a animatrónicos que aparecen solo de noche, con comportamientos más impredecibles e incluso fases de caza colaborativa.</p>
+                                <p>El parche también podría incluir arreglos de bugs en el sistema de guardado y mejoras de rendimiento en consolas, lo cual sería un alivio para quienes experimentan caídas de FPS en el Mega Pizzaplex. Los jugadores esperan correcciones en las luces intermitentes y en las rutas de IA que actualmente pueden romper la inmersión.</p>
+                                <p>Mientras tanto, la comunidad de speedrunners ya está ajustando sus rutas para incluir las nuevas áreas en caso de que se confirmen oficialmente. Los detalles sugieren que habrá atajos ocultos y salas de mantenimiento adicionales para jugadores experimentados.</p>
+                                <img src="IMG/FNAF SB.jpg" class="img-fluid rounded shadow-sm" alt="FNAF SB noticia">
+                            </div>
+                            <div class="tab-pane fade news-pane" id="news4" role="tabpanel" aria-labelledby="news4-tab">
+                                <h2 class="h3 text-warning">Help Wanted recibe modo extra</h2>
+                                <p>La colección VR presenta un nuevo escenario con desafíos y animatrónicos inéditos en el modo de supervivencia.</p>
+                                <p>El modo extra introduce pruebas de precisión y reflejos que ponen a prueba incluso a los fans más veteranos de la saga. Nuevos animatrónicos aparecen en secuencias rápidas donde cada error puede ser letal, y la atmósfera se siente aún más opresiva gracias a los efectos de sonido mejorados.</p>
+                                <p>Además, se incluye un sistema de puntuación y rankings para que los jugadores compitan por la mejor supervivencia. Esto hace de Help Wanted una experiencia más competitiva y rejugable, ideal para partidas cortas y para mejorar tus marcas personales.</p>
+                                <p>La actualización también ofrece opciones de accesibilidad mejoradas para modos de audio y visibilidad, haciéndolo más accesible sin perder la atmósfera de terror intenso. Los controles se han refinado para dar una respuesta más precisa en VR y en soportes tradicionales.</p>
+                                <img src="IMG/FNAF HW.jpg" class="img-fluid rounded shadow-sm" alt="FNAF HW noticia">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <aside class="bg-dark bg-opacity-10 border border-warning rounded-4 p-4 h-100">
+                    <h3 class="h5 text-warning mb-3">Curiosidades de Scott Cawthon</h3>
+                    <div class="accordion accordion-flush" id="scottAccordion">
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingOne">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseOne" aria-expanded="false" aria-controls="scottCollapseOne">
+                                    1. Comienzos como desarrollador
+                                </button>
+                            </h2>
+                            <div id="scottCollapseOne" class="accordion-collapse collapse" aria-labelledby="scottHeadingOne" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Scott empezó creando juegos cristianos y animaciones antes de hacerse famoso con FNAF, lo que le dio experiencia en diseño de personajes y suspenso.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingTwo">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseTwo" aria-expanded="false" aria-controls="scottCollapseTwo">
+                                    2. Inspiración en lugares reales
+                                </button>
+                            </h2>
+                            <div id="scottCollapseTwo" class="accordion-collapse collapse" aria-labelledby="scottHeadingTwo" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Mucho del terror en FNAF viene de restaurantes familiares y animatrónicos antiguos; Scott usó recuerdos de su infancia para crear el ambiente.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingThree">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseThree" aria-expanded="false" aria-controls="scottCollapseThree">
+                                    3. El misterio de las pistas
+                                </button>
+                            </h2>
+                            <div id="scottCollapseThree" class="accordion-collapse collapse" aria-labelledby="scottHeadingThree" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Scott es famoso por esconder secretos y códigos en su juego, lo que ha generado teorías y comunidades dedicadas a descifrarlos.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingFour">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseFour" aria-expanded="false" aria-controls="scottCollapseFour">
+                                    4. Su estilo narrativo
+                                </button>
+                            </h2>
+                            <div id="scottCollapseFour" class="accordion-collapse collapse" aria-labelledby="scottHeadingFour" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Scott combina terror simple con pistas crípticas; su narrativa usa el minimalismo para que los jugadores interpreten la historia.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingFive">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseFive" aria-expanded="false" aria-controls="scottCollapseFive">
+                                    5. Comunidad y teorías
+                                </button>
+                            </h2>
+                            <div id="scottCollapseFive" class="accordion-collapse collapse" aria-labelledby="scottHeadingFive" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    La comunidad de FNAF es famosa por crear teorías detalladas sobre cada pista, lo que aumenta el misterio y la popularidad del juego.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingSix">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseSix" aria-expanded="false" aria-controls="scottCollapseSix">
+                                    6. Influencias musicales
+                                </button>
+                            </h2>
+                            <div id="scottCollapseSix" class="accordion-collapse collapse" aria-labelledby="scottHeadingSix" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Los sonidos y la música de FNAF están diseñados para causar tensión, usando tonos simples y ritmos inestables que generan miedo.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingSeven">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseSeven" aria-expanded="false" aria-controls="scottCollapseSeven">
+                                    7. Su legado en indie
+                                </button>
+                            </h2>
+                            <div id="scottCollapseSeven" class="accordion-collapse collapse" aria-labelledby="scottHeadingSeven" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Scott inspiró a muchos desarrolladores indie a crear juegos de terror narrativos con historias profundas y atmósferas sombrías.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingEight">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseEight" aria-expanded="false" aria-controls="scottCollapseEight">
+                                    8. Easter eggs ocultos
+                                </button>
+                            </h2>
+                            <div id="scottCollapseEight" class="accordion-collapse collapse" aria-labelledby="scottHeadingEight" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Las entregas de FNAF están llenas de easter eggs que revelan personajes secundarios y nuevas teorías al explorar cada sala.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingNine">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseNine" aria-expanded="false" aria-controls="scottCollapseNine">
+                                    9. Animatrónicos cambiantes
+                                </button>
+                            </h2>
+                            <div id="scottCollapseNine" class="accordion-collapse collapse" aria-labelledby="scottHeadingNine" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Los animatrónicos cambian de apariencia entre cada juego, desde terror clásico hasta versiones más avanzadas y perturbadoras.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingTen">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseTen" aria-expanded="false" aria-controls="scottCollapseTen">
+                                    10. Control de la tensión
+                                </button>
+                            </h2>
+                            <div id="scottCollapseTen" class="accordion-collapse collapse" aria-labelledby="scottHeadingTen" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    FNAF usa tiempos de espera y flashbacks sonoros para crear tensión constante antes de cada salto de miedo.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingEleven">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseEleven" aria-expanded="false" aria-controls="scottCollapseEleven">
+                                    11. Rejugabilidad y secretos
+                                </button>
+                            </h2>
+                            <div id="scottCollapseEleven" class="accordion-collapse collapse" aria-labelledby="scottHeadingEleven" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Cada partida puede esconder secretos nuevos, lo que motiva a los jugadores a regresar una y otra vez para encontrarlos.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingTwelve">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseTwelve" aria-expanded="false" aria-controls="scottCollapseTwelve">
+                                    12. Cambios de perspectiva
+                                </button>
+                            </h2>
+                            <div id="scottCollapseTwelve" class="accordion-collapse collapse" aria-labelledby="scottHeadingTwelve" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Algunos juegos de la saga cambian la perspectiva del jugador, como Security Breach, para renovar la experiencia y el misterio.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning">
+                            <h2 class="accordion-header" id="scottHeadingThirteen">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseThirteen" aria-expanded="false" aria-controls="scottCollapseThirteen">
+                                    13. FNAF fuera del juego
+                                </button>
+                            </h2>
+                            <div id="scottCollapseThirteen" class="accordion-collapse collapse" aria-labelledby="scottHeadingThirteen" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    La serie generó libros, cómics y películas planeadas, ampliando su universo más allá del videojuego.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top border-warning border-bottom">
+                            <h2 class="accordion-header" id="scottHeadingFourteen">
+                                <button class="accordion-button collapsed text-white bg-dark bg-opacity-75" type="button" data-bs-toggle="collapse" data-bs-target="#scottCollapseFourteen" aria-expanded="false" aria-controls="scottCollapseFourteen">
+                                    14. Easter eggs en los finales
+                                </button>
+                            </h2>
+                            <div id="scottCollapseFourteen" class="accordion-collapse collapse" aria-labelledby="scottHeadingFourteen" data-bs-parent="#scottAccordion">
+                                <div class="accordion-body text-white">
+                                    Los finales de FNAF suelen incluir secretos y cinemáticas crípticas que animan a los fans a investigarlos a fondo.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-dark text-center text-white py-4">
+        <div class="container">
+        <div class="mb-3">
+            <a href="https://www.instagram.com/fnafnews1/" target="_blank" class="text-white mx-2"><i class="bi bi-instagram fs-4"></i></a>
+            <a href="https://www.youtube.com/@animdude" target="_blank" class="text-white mx-2"><i class="bi bi-youtube fs-4"></i></a>
+        </div>
+        <p class="mb-0">&copy; 2026 Five Nights at Freddy's</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Five Nights at Freddy's</title>
+    <link rel="shortcut icon" href="IMG/387704ad-3dbd-5267-b6bd-5e80b25f3056.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="estiloGaleria.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <style>
+        body {
+            background: radial-gradient(circle at top, rgba(255,255,255,0.03), transparent 25%), linear-gradient(180deg, #020202 0%, #0f0f0f 40%, #1b0000 100%);
+            color: #fff;
+        }
+        .blog-card {
+            background: rgba(10, 10, 10, 0.85);
+            border: 1px solid rgba(245, 163, 6, 0.25);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.25);
+        }
+        .blog-card .card-title {
+            color: #f5a306;
+        }
+        .blog-card .badge-theme {
+            display: inline-block;
+            padding: 0.35rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(245, 163, 6, 0.18);
+            color: #f5a306;
+            font-size: 0.8rem;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+        }
+        .blog-card p,
+        .blog-card li {
+            color: rgba(255, 255, 255, 0.85);
+        }
+        .blog-card li {
+            margin-bottom: 0.5rem;
+        }
+        .card-img-top {
+            height: 210px;
+            object-fit: cover;
+        }
+        .accordion-button {
+            padding: 0.7rem 1rem;
+            min-height: auto;
+            font-size: 0.95rem;
+        }
+        .accordion-body {
+            padding: 0.75rem 1rem;
+            font-size: 0.94rem;
+            line-height: 1.45;
+            max-height: 180px;
+            overflow-y: auto;
+        }
+        .accordion-item {
+            border-bottom: 1px solid rgba(245, 163, 6, 0.15);
+        }
+        .hero-full {
+            position: relative;
+            width: 100%;
+            min-height: 60vh;
+            max-height: 680px;
+            overflow: hidden;
+            margin-bottom: 2rem;
+        }
+        .hero-full img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            filter: saturate(0.9) brightness(0.65);
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+            text-align: center;
+        }
+        .hero-overlay h1 {
+            font-size: clamp(2.2rem, 4vw, 4rem);
+            line-height: 1.05;
+            color: #f5a306;
+            text-shadow: 0 0 20px rgba(0,0,0,0.65);
+        }
+        .hero-overlay p {
+            color: rgba(255,255,255,0.92);
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .navbar-brand img.navbar-logo {
+            height: 36px;
+            width: auto;
+            object-fit: contain;
+        }
+    </style>
+</head>
+<body>
+    <audio src="musica/Five Nights at Freddy's 3 Song (Feat. EileMonty & Orko) - Die In A Fire (FNAF3) - Living Tombstone [AibtyCAhyQE].mp3" autoplay loop volume="0.6" preload="auto"></audio>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+        <a class="navbar-brand fw-bold" href="indexA.html"><img src="IMG/0b226c450798410ac541646c86ec31afd840e5beab817a5d84fa821e7db61981ec84c3b4a3f072a7a2e1899c9fb06c6ed2b407525721569f32872bd44115bace4a4b441a900013d695b9cf9a8bc1d2b5280db11c91f9217baf4560fb79532862.jfif" alt="FNAF logo" class="navbar-logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="indexA.html"><i class="bi bi-house-fill me-1"></i>Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="Nosotros.html"><i class="bi bi-people-fill me-1"></i>Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html"><i class="bi bi-journal-text me-1"></i>Blog</a></li>
+            <li class="nav-item"><a class="nav-link" href="Noticia.html"><i class="bi bi-newspaper me-1"></i>Noticias</a></li>
+            <li class="nav-item"><a class="nav-link" href="indexVideos.html"><i class="bi bi-play-btn-fill me-1"></i>Videos</a></li>
+            <li class="nav-item"><a class="nav-link" href="tienda.html"><i class="bi bi-cart-fill me-1"></i>Tienda</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="Contactos.html"><i class="bi bi-envelope-fill me-1"></i>Contactos</a></li>
+            </ul>
+        </div>
+        </div>
+    </nav>
+    <section class="hero-full">
+        <img src="IMG/01a84265-e09c-5682-92ce-681c89a1afe2.jpg" alt="Portada FNAF 4">
+        <div class="hero-overlay">
+            <div>
+                <h1>Five Nights at Freddy's 4</h1>
+                <p>Explora mas juegos basados en esta franquicia que te haran cagarte en los calzetines</p>
+            </div>
+        </div>
+    </section>
+    <main class="container py-5">
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <h2 class="text-warning mb-3">Juegos de Steam</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-sm-6">
+                        <div class="card blog-card h-100">
+                            <img src="IMG/FNAF1.jpg" class="card-img-top" alt="FNAF 1">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">FNAF 1</h3>
+                                <p class="card-text">El original de la saga donde debes vigilar las cámaras y sobrevivir a Freddy y sus animatrónicos.</p>
+                                <a href="https://store.steampowered.com/app/319510/Five_Nights_at_Freddys/" target="_blank" class="btn btn-warning mt-auto text-dark">Ir a Steam</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                        <div class="card blog-card h-100">
+                            <img src="IMG/FNAF%20SOTM.jpg" class="card-img-top" alt="FNAF SOTM">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">FNAF SOTM</h3>
+                                <p class="card-text">La historia de un niño que se ve envuelto en el misterio de los animatrónicos del parque temático en el pasado.</p>
+                                <a href="https://store.steampowered.com/app/2215390/Five_Nights_at_Freddys_Secret_of_the_Mimic/" target="_blank" class="btn btn-warning mt-auto text-dark">Ir a Steam</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                        <div class="card blog-card h-100">
+                            <img src="IMG/FNAF%20SB.jpg" class="card-img-top" alt="FNAF SB">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">FNAF SB</h3>
+                                <p class="card-text">Te embarcas en una línea de tiempo alternativa donde debes sobrevivir a los animatrónicos que persiguen la memoria de Henry.</p>
+                                <a href="https://store.steampowered.com/app/747660/Five_Nights_at_Freddys_Security_Breach/" target="_blank" class="btn btn-warning mt-auto text-dark">Ir a Steam</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                        <div class="card blog-card h-100">
+                            <img src="IMG/FNAF%20HW.jpg" class="card-img-top" alt="FNAF HW">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">FNAF HW</h3>
+                                <p class="card-text">Ayuda a un niño a sobrevivir a los animatrónicos en una experiencia de terror psicológico y muy interactiva con demasiados misterios y mecánicas nuevas.</p>
+                                <a href="https://store.steampowered.com/app/732690/FIVE_NIGHTS_AT_FREDDYS_HELP_WANTED/" target="_blank" class="btn btn-warning mt-auto text-dark">Ir a Steam</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                        <div class="card blog-card h-100">
+                            <img src="IMG/FNAF%20SL.jpg" class="card-img-top" alt="FNAF SL">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title">FNAF SL</h3>
+                                <p class="card-text">Sister Location: vuelve la saga con más historia y una nueva dinámica de distintas salas en Circus Baby's con una historia de trasfondo realmente macabra.</p>
+                                <a href="https://store.steampowered.com/app/506610/Five_Nights_at_Freddys_Sister_Location/" target="_blank" class="btn btn-warning mt-auto text-dark">Ir a Steam</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <h2 class="text-warning mb-3">Detalles completos de cada juego</h2>
+                <div class="accordion accordion-flush blog-card p-3" id="detailsAccordion">
+                    <div class="accordion-item bg-transparent border-0">
+                        <h2 class="accordion-header" id="headingOneDetail">
+                            <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOneDetail" aria-expanded="false" aria-controls="collapseOneDetail">
+                                FNAF 1
+                            </button>
+                        </h2>
+                        <div id="collapseOneDetail" class="accordion-collapse collapse" aria-labelledby="headingOneDetail" data-bs-parent="#detailsAccordion">
+                            <div class="accordion-body text-white">
+                                <p>El juego original de Scott Cawthon te pone en la oficina de seguridad de Freddy Fazbear's Pizza. Debes monitorizar las cámaras, gestionar las puertas y ahorrar energía mientras Freddy, Bonnie, Chica y Foxy intentan alcanzarte.</p>
+                                <p>Su tensión constante y los saltos repentinos lo convirtieron en un clásico del terror indie.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item bg-transparent border-0">
+                        <h2 class="accordion-header" id="headingTwoDetail">
+                            <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwoDetail" aria-expanded="false" aria-controls="collapseTwoDetail">
+                                FNAF SOTM
+                            </button>
+                        </h2>
+                        <div id="collapseTwoDetail" class="accordion-collapse collapse" aria-labelledby="headingTwoDetail" data-bs-parent="#detailsAccordion">
+                            <div class="accordion-body text-white">
+                                <p>Secret of the Mimic añade un nuevo capítulo a la saga con un tono más narrativo y un enfoque en la investigación de un parque temático maldito.</p>
+                                <p>Se introduce una atmósfera más sombría y confusa, donde los animatrónicos pueden moverse de formas inesperadas y la historia se revela a través de registros y escenas perturbadoras.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item bg-transparent border-0">
+                        <h2 class="accordion-header" id="headingThreeDetail">
+                            <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThreeDetail" aria-expanded="false" aria-controls="collapseThreeDetail">
+                                FNAF SB
+                            </button>
+                        </h2>
+                        <div id="collapseThreeDetail" class="accordion-collapse collapse" aria-labelledby="headingThreeDetail" data-bs-parent="#detailsAccordion">
+                            <div class="accordion-body text-white">
+                                <p>Security Breach amplía el mundo con un entorno libre dentro del Mega Pizzaplex. Aquí debes moverte, esconderte y sobrevivir durante la noche con enemigos como Glamrock Freddy, Monty y Roxanne.</p>
+                                <p>El juego combina acción en tiempo real, exploración y una experiencia más abierta, manteniendo la tensión de la saga.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item bg-transparent border-0">
+                        <h2 class="accordion-header" id="headingFourDetail">
+                            <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFourDetail" aria-expanded="false" aria-controls="collapseFourDetail">
+                                FNAF HW
+                            </button>
+                        </h2>
+                        <div id="collapseFourDetail" class="accordion-collapse collapse" aria-labelledby="headingFourDetail" data-bs-parent="#detailsAccordion">
+                            <div class="accordion-body text-white">
+                                <p>Help Wanted es una colección de minijuegos en realidad virtual que recrea clásicos de la saga y añade experiencias nuevas. Incluye secciones de tensión con visión limitada, reparación de circuitos y encuentros directos con animatrónicos.</p>
+                                <p>Su nostalgia y diseño de niveles lo hacen ideal como puente entre los títulos originales y las nuevas entregas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item bg-transparent border-0">
+                        <h2 class="accordion-header" id="headingFiveDetail">
+                            <button class="accordion-button collapsed bg-dark text-white" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFiveDetail" aria-expanded="false" aria-controls="collapseFiveDetail">
+                                FNAF SL
+                            </button>
+                        </h2>
+                        <div id="collapseFiveDetail" class="accordion-collapse collapse" aria-labelledby="headingFiveDetail" data-bs-parent="#detailsAccordion">
+                            <div class="accordion-body text-white">
+                                <p>Sister Location ofrece una narrativa más profunda con múltiples habitaciones, tareas específicas y un enfoque en Circus Baby. Cada nivel presenta un reto diferente y una historia que desvela secretos sobre el origen de los animatrónicos.</p>
+                                <p>Su ambientación mecánica y la presencia de personajes como Ballora, Funtime Freddy y Ennard la convierten en una experiencia única dentro de la saga.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-dark text-center text-white py-4">
+        <div class="container">
+        <div class="mb-3">
+            <a href="https://www.instagram.com/fnafnews1/" target="_blank" class="text-white mx-2"><i class="bi bi-instagram fs-4"></i></a>
+            <a href="https://www.youtube.com/@animdude" target="_blank" class="text-white mx-2"><i class="bi bi-youtube fs-4"></i></a>
+        </div>
+        <p class="mb-0">&copy; 2026 Five Nights at Freddy's</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
